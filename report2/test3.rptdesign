@@ -526,11 +526,7 @@ WHERE company_id = 1;
                             <property name="resultSetColumn">emp_name</property>
                         </data>
                     </cell>
-                    <cell id="151">
-                        <data id="152">
-                            <property name="resultSetColumn">dept_name</property>
-                        </data>
-                    </cell>
+                    <cell id="151"/>
                     <cell id="153">
                         <data id="154">
                             <property name="resultSetColumn">salary_amt</property>
@@ -548,7 +544,11 @@ WHERE company_id = 1;
                         </data>
                     </cell>
                     <cell id="157"/>
-                    <cell id="158"/>
+                    <cell id="158">
+                        <data id="152">
+                            <property name="resultSetColumn">dept_name</property>
+                        </data>
+                    </cell>
                     <cell id="159"/>
                 </row>
             </footer>
